@@ -3,8 +3,7 @@
 
 <center><Body bgcolor="#000000">
 
-<img src="website/IPH Logo.png" ALT="some text" Width="400px" Height="100px"/>
-<marquee><h4><font color ="red"> Implsehazard was created as an operation that could destroy the Nebulaq Forces </h4></marquee>
+<h1> Welcome to the Impulsehazard Wiki!  </h1>
 <h3><center><font color ="white">When Earth becomes inhabitable, invasion is the only thing to do. But it all fails. </h3>
 <p><center><font color ="white">After the invasion, the war against the alien terrorist group, the Nebulaqs, begin. Being lead by their leader, Quazarlc, these aliens have done many amazing feats. They rendered Cyber-Weapons obsolete and genetically enhanced their soldiers to make their skin impervious to regular gun rounds. Then, they came to the planet T3rP1N and they destroyed the digital world trade centers on October 12, 4002. But, the war against the Nebulaqs has only just begun, and you are the only one who could end the war.</p>
 <lb>
